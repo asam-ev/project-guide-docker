@@ -9,7 +9,7 @@ RUN npm install &&\
 RUN apt install -y python3-setuptools python3-wheel python3-yaml python3-pyquery
 RUN apt-get install -y graphviz protobuf-compiler build-essential libssl-dev cmake ruby bundler
 RUN update-alternatives --install /usr/bin/python python /usr/bin/python3.11 2
-RUN npm i -g @antora/cli@3.2.0-rc.2 @antora/site-generator@3.2.0-rc.2 @antora/site-generator-default@3.2.0-rc.2 && npm i -g @antora/lunr-extension@latest
+RUN npm i -g @antora/cli@3.2.0 @antora/site-generator@3.2.0 @antora/site-generator-default@3.2.0 && npm i -g @antora/lunr-extension@latest
 RUN npm i -g --save vinyl
 RUN npm i -g -y jquery
 RUN npm i -g -y jsdom
